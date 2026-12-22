@@ -1,0 +1,72 @@
+[
+  {
+    "id": "S01",
+    "category": "Лікування",
+    "name": "Пломба",
+    "price_uah": 1200,
+    "training_only": true
+  },
+  {
+    "id": "S02",
+    "category": "Лікування",
+    "name": "Лікування каналів",
+    "price_uah": 2800,
+    "training_only": true
+  },
+  {
+    "id": "S03",
+    "category": "Лікування",
+    "name": "Знеболення",
+    "price_uah": 250,
+    "training_only": true
+  },
+  {
+    "id": "S04",
+    "category": "Гігієна",
+    "name": "Чистка Air Flow",
+    "price_uah": 1100,
+    "training_only": true
+  },
+  {
+    "id": "S05",
+    "category": "Гігієна",
+    "name": "Відбілювання",
+    "price_uah": 4500,
+    "training_only": true
+  },
+  {
+    "id": "S06",
+    "category": "Гігієна",
+    "name": "Консультація",
+    "price_uah": 0,
+    "training_only": true
+  },
+  {
+    "id": "S07",
+    "category": "Протезування",
+    "name": "Коронка металокераміка",
+    "price_uah": 3900,
+    "training_only": true
+  },
+  {
+    "id": "S08",
+    "category": "Протезування",
+    "name": "Коронка цирконій",
+    "price_uah": 7500,
+    "training_only": true
+  },
+  {
+    "id": "S09",
+    "category": "Діти",
+    "name": "Лікування молочного зуба",
+    "price_uah": 900,
+    "training_only": true
+  },
+  {
+    "id": "S10",
+    "category": "Діти",
+    "name": "Срібління",
+    "price_uah": 400,
+    "training_only": true
+  }
+]
